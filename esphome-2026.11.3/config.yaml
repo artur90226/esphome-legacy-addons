@@ -1,0 +1,38 @@
+---
+url: https://github.com/artur90226/esphome-legacy-addons
+arch:
+  - amd64
+  - aarch64
+hassio_api: true
+auth_api: true
+host_network: true
+ingress: true
+ingress_port: 0
+panel_icon: mdi:chip
+uart: true
+ports:
+  6052/tcp: null
+map:
+  - ssl:ro
+  - config:rw
+discovery:
+  - esphome
+schema:
+  status_use_ping: bool?
+  streamer_mode: bool?
+  home_assistant_dashboard_integration: bool?
+  default_compile_process_limit: int(1,)?
+  ssl: bool?
+  certfile: str?
+  keyfile: str?
+  leave_front_door_open: bool?
+backup_exclude:
+  - '*/*/'
+init: false
+startup: services
+name: ESPHome Tessera 2026.11.3
+panel_title: ESPHome Tessera 2026.11.3
+version: "2026.11.3"
+slug: esphome-tessera-2026113
+description: ESPHome 2026.11.3 for Tessera compatibility
+image: ghcr.io/esphome/esphome-hassio
