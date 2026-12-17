@@ -1,3 +1,3 @@
-name: "Legacy ESPHome versions repository"
-url: "https://github.com/khenderick/esphome-legacy-addons"
-maintainer: "Kenneth Henderick <kenneth@ketronic.be>"
+name: "ESPHome Legacy + Tessera"
+url: "https://github.com/artur90226/esphome-legacy-addons"
+maintainer: "artur90226"
